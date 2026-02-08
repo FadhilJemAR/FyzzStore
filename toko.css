@@ -108,9 +108,11 @@ width: 100%;
 #hero a.button {
     padding: 16px 30px;
     background-color: blue;
+    display:flex;
     border-radius: 50px;
     margin-left: 35px;
     transition: all 0.35s ease;
+    width:100%;
 }
 
 #hero a.button:hover {
